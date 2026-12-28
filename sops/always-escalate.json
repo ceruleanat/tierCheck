@@ -1,0 +1,36 @@
+{
+  "rules": [
+    {
+      "id": "safety",
+      "title": "Someone may be in danger",
+      "why": "A person who is trained for this needs to see it now.",
+      "message": "Contact a person now. Call your supervisor or the school's safety contact, and don't leave this waiting in a ticket. If someone is in danger right now, call 911 first.",
+      "before_ai": true,
+      "phrases": ["hurt himself", "hurt herself", "hurt themselves", "self harm", "suicide", "threat", "threatened", "not safe"]
+    },
+    {
+      "id": "stolen-account",
+      "title": "Someone else may be using an account",
+      "why": "Every minute the account stays open can do more harm.",
+      "message": "Someone else may be using this account. Escalate it now, before trying any steps.",
+      "before_ai": false,
+      "phrases": ["hacked", "phishing", "someone else logged in", "suspicious link", "gave their password", "did not send"]
+    },
+    {
+      "id": "private-data",
+      "title": "Someone saw, or is asking for, information they shouldn't have",
+      "why": "Student information is private. The school may have to report it if it gets out.",
+      "message": "Share nothing, and don't confirm whether the student is enrolled. Escalate it now.",
+      "before_ai": true,
+      "phrases": ["another student's grades", "someone else's records", "wrong parent", "wrong family", "private information", "not on the account", "isn't on the account"]
+    },
+    {
+      "id": "outage",
+      "title": "Many people have the same problem at once",
+      "why": "One person's steps can't fix a system that is down for everyone.",
+      "message": "Many people have this problem, so steps for one person won't fix it. Escalate it now as an outage.",
+      "before_ai": false,
+      "phrases": ["whole class", "whole school", "nobody can", "everyone is", "all students", "all teachers", "several teachers", "system is down"]
+    }
+  ]
+}

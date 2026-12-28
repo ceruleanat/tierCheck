@@ -1,0 +1,12 @@
+{
+  "id": "parent-access",
+  "title": "A parent can't see their student in Canvas",
+  "symptoms": ["parent account shows no student", "observer can't see courses", "pairing code doesn't work", "guardian needs access to grades"],
+  "steps": [
+    {"do": "Check that the parent is listed as a guardian on the student's record.", "check": "They are listed. If not, stop here and send them to the registrar."},
+    {"do": "Ask whether they are signed in with their own parent account, not the student's.", "check": "Canvas shows the parent's name under Account."},
+    {"do": "Have the student make a new pairing code in their Canvas settings.", "check": "The code is less than seven days old and has not been used."},
+    {"do": "Have the parent add the student with the new code.", "check": "The student's courses show on the parent's dashboard."}
+  ],
+  "handoff": ["Whether they are a guardian on the record", "Which account they are signed in with", "The message when they enter the code", "When the code was made"]
+}

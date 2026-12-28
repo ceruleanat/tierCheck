@@ -1,0 +1,60 @@
+<!-- templates/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tier Check</title>
+    <meta name="description" content="Tier Check: an AI ticket coach. Check the basics before you escalate. A demo with made-up data.">
+    <link rel="icon" href="/static/icon/yue.svg" type="image/svg+xml">
+    <link rel="icon" href="/static/icon/yue-32.png" type="image/png" sizes="32x32">
+    <link rel="preload" href="/static/fonts/AtkinsonHyperlegible-Regular-Latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/fonts/IBMPlexSans-SemiBold-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <p id="say" class="unseen" role="status"></p>
+    <header class="bar">
+        <h1>Tier Check <span class="full">AI ticket coach</span></h1>
+        <div class="about">
+            <p class="tagline">Check the basics before you escalate.</p>
+            <p class="soft">Practice procedures ahead of time in <a href="https://tier-up.natalie-farrell.com">Tier Up</a>.</p>
+        </div>
+    </header>
+    <main class="desk">
+        <p class="note demo"><b>Use made-up tickets only.</b> Don’t enter real names or private details.</p>
+        <section class="card" id="tickets" aria-label="Tickets">
+            <h2>Pick a sample ticket</h2>
+            <ul id="picks"></ul>
+            <p id="typed" class="typed" hidden></p>
+            <button type="button" id="change">Pick or type another ticket</button>
+            <form class="own" id="own-form" novalidate>
+                <label for="own">Or type a made-up one</label>
+                <p id="privacy" class="private"><b>Typed tickets go to an AI service,</b> so don’t enter real names or private details. Tier Check doesn’t save what you type.</p>
+                <textarea id="own" maxlength="{{ longest }}" placeholder="What did the caller say?" aria-describedby="privacy own-wrong"></textarea>
+                <p id="own-wrong" class="wrong" role="alert"></p>
+                <div class="actions"><button class="main" id="find">Find the answer</button></div>
+            </form>
+        </section>
+        <section class="card answer" id="answer" aria-label="Answer"></section>
+        <section class="card tested" aria-labelledby="tested">
+            <h2 id="tested">How it was tested</h2>
+            <div>
+                <h3>Right answers on 59 practice tickets</h3>
+                <p class="score"><label for="keyword">Keyword search</label><progress id="keyword" value="35" max="59"></progress><span>35 of 59</span></p>
+                <p class="score"><label for="ai">AI</label><progress id="ai" class="ai" value="59" max="59"></progress><span>59 of 59</span></p>
+                <p>The AI was improved using these tickets, so it was then tested once on tickets it had never seen. It got <b>39 of 40</b> right in one set, and <b>20 of 20</b> in another. It missed no escalations in either set.</p>
+                <p class="soft">That’s still a small test, and real tickets would be messier.</p>
+            </div>
+            <div>
+                <h3>Known weakness</h3>
+                <p>It can miss a problem that has gone on for a week or more. It missed one in 1 of 3 tries, and gave a guide instead of escalating.</p>
+                <p><b>If two fixes have failed and it’s been a week, escalate it.</b></p>
+            </div>
+        </section>
+    </main>
+    <noscript>Tier Check needs JavaScript turned on.</noscript>
+    <script id="data" type="application/json">{{ data|tojson }}</script>
+    <script type="module" src="/static/app.js"></script>
+</body>
+</html>

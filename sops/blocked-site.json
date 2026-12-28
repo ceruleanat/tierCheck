@@ -1,0 +1,12 @@
+{
+  "id": "blocked-site",
+  "title": "A website needed for class is blocked",
+  "symptoms": ["site is blocked", "blocked by administrator message", "web filter stops a class website", "teacher needs a website opened"],
+  "steps": [
+    {"do": "Get the full web address and a picture of the block message.", "check": "The message is from the school's filter, not from the website itself."},
+    {"do": "Ask the teacher which lesson needs the site, and for which class.", "check": "A teacher has confirmed that it is for schoolwork."},
+    {"do": "Look for the site on the approved list.", "check": "If it is approved, have the student sign out and in again to pick up the change."},
+    {"do": "If it is not on the list, fill in the website approval form for the teacher.", "check": "The form is sent, and the teacher knows to expect an answer from the reviewers."}
+  ],
+  "handoff": ["Full web address", "Picture of the block message", "Teacher, class and lesson", "Whether it is on the approved list"]
+}

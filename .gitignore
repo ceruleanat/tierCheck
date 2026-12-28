@@ -1,0 +1,9 @@
+# .gitignore
+.venv/
+.env
+.spending.sqlite3*
+__pycache__/
+.pytest_cache/
+# The tickets for the last tests stay out of the public repository.
+tickets/held-back.json
+tickets/final-check.json

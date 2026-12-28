@@ -1,0 +1,12 @@
+{
+  "id": "chromebook-frozen",
+  "title": "A Chromebook is frozen or won't turn on",
+  "symptoms": ["Chromebook won't turn on", "black screen", "frozen and won't respond", "won't charge", "stuck on the logo"],
+  "steps": [
+    {"do": "Plug the Chromebook in with its own charger, in a wall outlet, for 30 minutes.", "check": "The charging light comes on."},
+    {"do": "Hold Refresh and press Power to do a hard reset.", "check": "The screen comes on. If it does, you are done."},
+    {"do": "Try a different outlet and, if there is one, a different charger.", "check": "You know whether the charger is the problem."},
+    {"do": "Ask about drops, spills or cracks.", "check": "You have written down any damage, or that there is none."}
+  ],
+  "handoff": ["Whether the charging light comes on", "Result of the hard reset", "Any drops, spills or cracks", "Chromebook asset tag"]
+}

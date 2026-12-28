@@ -1,0 +1,12 @@
+{
+  "id": "google-assignment",
+  "title": "A Google assignment won't open inside Canvas",
+  "symptoms": ["Google Doc assignment won't load in Canvas", "asked for permission to open a Google file", "error opening Google Assignments", "blank page where the document should be"],
+  "steps": [
+    {"do": "Ask which Google account is showing in the corner of the browser.", "check": "It is the school account, and no personal account is signed in beside it."},
+    {"do": "Have the student sign out of every Google account, then sign in with the school one only.", "check": "The assignment opens. If it does, you are done."},
+    {"do": "Have them open the same assignment in a private window.", "check": "If it opens there, clear the browser's cache and cookies for Canvas and Google."},
+    {"do": "Ask whether other students in the class can open the same assignment.", "check": "You know whether it is one student or the whole class."}
+  ],
+  "handoff": ["The exact error message or number", "Which account was signed in", "What happened in a private window", "One student or the whole class"]
+}

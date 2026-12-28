@@ -1,0 +1,12 @@
+{
+  "id": "chromebook-wifi",
+  "title": "A school Chromebook won't connect to home Wi-Fi",
+  "symptoms": ["Chromebook has no internet", "Wi-Fi won't connect", "network not listed", "connected but pages don't load", "keeps dropping the connection"],
+  "steps": [
+    {"do": "Ask whether a phone or another computer works on the same Wi-Fi.", "check": "It does. If nothing works, the family needs to call their internet provider."},
+    {"do": "On the Chromebook, turn Wi-Fi off and on, then pick the home network again.", "check": "The network is in the list and accepts its password."},
+    {"do": "Have them forget the network, restart the Chromebook, and join again.", "check": "It says connected, and a web page opens."},
+    {"do": "Try a phone hotspot, if the family has one.", "check": "You know whether the trouble is the Chromebook or the home network."}
+  ],
+  "handoff": ["Whether other devices work on the same Wi-Fi", "The exact message on the Chromebook", "Whether a hotspot worked", "Chromebook asset tag"]
+}

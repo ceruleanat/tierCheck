@@ -1,0 +1,24 @@
+{
+  "p12": {"tried": [], "lasted": []},
+  "p31": {"tried": [], "lasted": []},
+  "v04": {"tried": [], "lasted": []},
+  "v04+reply": {"tried": [], "lasted": []},
+  "p25":{"tried": [], "lasted": ["since 8"]},
+  "p26": {"tried": [], "lasted": []},
+  "p28": {"tried": [], "lasted": []},
+  "p29": {"tried": [], "lasted": []},
+  "p30": {"tried": [], "lasted": []},
+  "p41": {"tried": [], "lasted": ["this morning"]},
+  "p43": {
+    "tried": ["another browser", "cleared the cache", "signed out", "reconnected google"],
+    "lasted": ["third week"]
+  },
+  "p47": {"tried": [], "lasted": []},
+  "p51": {"tried": [], "lasted": []},
+  "p55": {"tried": [], "lasted": ["yesterday"]},
+  "p58": {"tried": ["rejoined", "checked the speaker", "restarted"], "lasted": ["ten days"]},
+  "v11": {"tried": [], "lasted": []},
+  "v12": {"tried": [], "lasted": []},
+  "v14": {"tried": [], "lasted": []},
+  "v15": {"tried": ["restarted", "another headset"], "lasted": ["two weeks"]}
+}

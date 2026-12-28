@@ -1,0 +1,12 @@
+{
+  "id": "grade-not-showing",
+  "title": "A grade is in Canvas but not on the report card",
+  "symptoms": ["grade missing from report card", "grades don't match between Canvas and the student information system", "grade didn't sync", "old grade still showing"],
+  "steps": [
+    {"do": "Open the assignment in the Canvas gradebook and see whether its grade is posted.", "check": "It is posted, not hidden. If it is hidden, the teacher needs to post it."},
+    {"do": "Check that the assignment is marked to sync to the student information system.", "check": "The sync option is on."},
+    {"do": "Compare the due date with the grading period's dates.", "check": "The due date falls inside the open grading period."},
+    {"do": "Look at when the grade was entered and when the last sync ran.", "check": "The last sync ran after the grade was entered. If not, wait for the next one."}
+  ],
+  "handoff": ["Course and assignment name", "Grade in each system", "Whether it is posted and marked to sync", "Time of the last sync"]
+}

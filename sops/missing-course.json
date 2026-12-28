@@ -1,0 +1,12 @@
+{
+  "id": "missing-course",
+  "title": "A course is missing from a student's Canvas dashboard",
+  "symptoms": ["course not on dashboard", "class doesn't show up in Canvas", "missing course after schedule change", "newly enrolled student sees no classes"],
+  "steps": [
+    {"do": "Have the student open Courses, then All Courses, and look for the class there.", "check": "If the class is listed, they can star it to put it on the dashboard, and you are done."},
+    {"do": "Look up the student's schedule in the student information system.", "check": "The class is on the schedule, with a start date of today or earlier."},
+    {"do": "Look at the class in Canvas and see whether it is published.", "check": "It says published. If not, ask the teacher to publish it."},
+    {"do": "Check when the student was added to the class.", "check": "It was more than one day ago. New enrollments arrive with the overnight sync, so a newer one only needs time."}
+  ],
+  "handoff": ["Course name and section", "Whether it is on the schedule, and the start date", "Whether the course is published", "Date the student was added"]
+}

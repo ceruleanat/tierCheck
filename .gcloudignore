@@ -1,0 +1,12 @@
+# .gcloudignore
+# What a deploy from this folder never sends to Google.
+.git
+.gitignore
+.venv/
+.env
+.spending.sqlite3*
+__pycache__/
+.pytest_cache/
+tests/
+tickets/held-back.json
+tickets/final-check.json

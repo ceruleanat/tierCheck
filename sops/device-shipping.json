@@ -1,0 +1,12 @@
+{
+  "id": "device-shipping",
+  "title": "A shipped device hasn't arrived",
+  "symptoms": ["laptop hasn't arrived", "where is my package", "tracking number not moving", "device shipped to the wrong address", "delivered but not received"],
+  "steps": [
+    {"do": "Find the shipment on the shipping sheet and open its tracking page.", "check": "You know its status: not sent, on its way, delivered or returned."},
+    {"do": "Compare the address on the label with the one on the student's record.", "check": "They match. If not, stop here and hand it off."},
+    {"do": "If it says delivered, ask the family to look by other doors and ask the neighbors.", "check": "They have looked, and still don't have it."},
+    {"do": "If it is on its way, see when the tracking last changed.", "check": "It changed in the last five working days. If so, give the family the expected date."}
+  ],
+  "handoff": ["Tracking status and the date it last changed", "Whether the addresses match", "Where the family has looked", "What was in the box"]
+}

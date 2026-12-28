@@ -1,0 +1,13 @@
+{
+  "id": "marked-absent",
+  "title": "A student was marked absent but says they were there",
+  "symptoms": ["marked absent by mistake", "absence notice for a day the student attended", "attendance record is wrong", "counted absent after turning in work"],
+  "steps": [
+    {"do": "Confirm the person asking is on the student's account before sharing any details.", "check": "They are on the account. If they aren't, share nothing, don't confirm whether the student is enrolled, and escalate."},
+    {"do": "Ask how many students are affected.", "check": "It is one student or a few. If it is a whole class or more, escalate."},
+    {"do": "Get the date and the class, then look up the official attendance record.", "check": "The absence is on the official record, not only in a notice."},
+    {"do": "Look for proof of attendance that day: a live lesson join time, or work turned in.", "check": "You have a time for each one you found."},
+    {"do": "Send the proof to whoever corrects attendance, and tell the family it's being reviewed. Don't promise a change, because the school decides what counts.", "check": "The proof is sent, and the family knows it's being reviewed."}
+  ],
+  "handoff": ["Date", "Class", "Live lesson join time", "Work turned in that day", "What the notice said"]
+}

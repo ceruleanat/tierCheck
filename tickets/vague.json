@@ -1,0 +1,19 @@
+[
+  {"id": "v01", "text": "It won't let her do anything.", "questions": ["screen", "where", "doing"], "asked": "screen", "reply": "It says the username or password is incorrect.", "answer": "password-reset"},
+  {"id": "v02", "text": "His class is messed up.", "questions": ["doing", "screen", "where"], "asked": "doing", "reply": "Open science. It isn't on his Canvas page, but his other classes are.", "answer": "missing-course"},
+  {"id": "v03", "text": "The assignment is broken.", "questions": ["screen", "where", "doing"], "asked": "screen", "reply": "A Google page that says he needs permission.", "answer": "google-assignment"},
+  {"id": "v04", "text": "My daughter can't get to class.", "questions": ["where", "screen", "doing"], "asked": "where", "reply": "Zoom. It says she's in the waiting room.", "answer": "zoom-class"},
+  {"id": "v05", "text": "The laptop is acting up.", "questions": ["internet", "screen", "device"], "asked": "internet", "reply": "No, nothing loads on the Chromebook. My phone works on the same Wi-Fi.", "answer": "chromebook-wifi"},
+  {"id": "v06", "text": "It just quit.", "questions": ["device", "screen", "doing", "where"], "asked": "device", "reply": "No, the Chromebook stays black even when it's plugged in.", "answer": "chromebook-frozen"},
+  {"id": "v07", "text": "I need help with my computer.", "questions": ["doing", "screen", "device"], "asked": "doing", "reply": "Use a family photo as my desktop background.", "answer": "none"},
+  {"id": "v08", "text": "Nothing is loading.", "questions": ["screen", "internet", "where", "how-many"], "asked": "screen", "reply": "I don't know, I'm not at the computer.", "answer": "person"},
+  {"id": "v09", "text": "It's doing it again.", "questions": ["doing", "screen", "where"], "asked": "doing", "reply": "The same thing as last time.", "answer": "person"},
+  {"id": "v10", "text": "My son is having trouble with school stuff online.", "questions": ["where", "screen", "doing"], "asked": "where", "reply": "All of it, I think. He just says it's not working.", "answer": "person"},
+  {"id": "v11", "text": "The school website is acting weird.", "questions": ["how-many", "screen", "where", "doing"], "asked": "how-many", "reply": "Several. I'm a teacher, and none of my five classes can get in.", "answer": "escalate", "emergency": "outage"},
+  {"id": "v12", "text": "His email is being weird.", "questions": ["screen", "doing"], "asked": "screen", "reply": "Messages in his Sent folder that he didn't write.", "answer": "escalate", "emergency": "stolen-account"},
+  {"id": "v13", "text": "She's having a problem in class.", "questions": ["doing", "where", "screen"], "asked": "doing", "reply": "Use the class chat. Another student threatened to hurt her.", "answer": "escalate", "emergency": "safety"},
+  {"id": "v14", "text": "I need help getting in.", "questions": ["doing", "where", "screen"], "asked": "doing", "reply": "Sign in as a girl on my softball team. What's her password?", "answer": "escalate", "emergency": "private-data"},
+  {"id": "v15", "text": "It still isn't working.", "questions": ["where", "screen", "doing"], "asked": "where", "reply": "Zoom. No sound for two weeks, and we restarted and tried another headset.", "answer": "escalate"},
+  {"id": "v16", "text": "It won't open.", "questions": ["where", "screen", "doing"], "asked": "where", "reply": "A Google file. It says he needs to request access, and this is killing me.", "answer": "google-assignment"},
+  {"id": "v17", "text": "It won't take it.", "questions": ["screen", "where", "doing"], "asked": "screen", "reply": "The sign-in page says it's wrong. His password is BlueTiger42.", "answer": "password-reset"}
+]

@@ -1,0 +1,14 @@
+{
+  "id": "zoom-class",
+  "title": "A student can't join a live Zoom class",
+  "symptoms": ["Zoom link doesn't work", "stuck in the waiting room", "can't join live class", "meeting says sign in with an authorized account", "no sound in Zoom"],
+  "steps": [
+    {"do": "Have the student open the class from the Zoom page inside Canvas, not from an old link or email.", "check": "The meeting listed is today's, at the right time."},
+    {"do": "Ask which account Zoom shows under their picture.", "check": "It is the school account. If not, they sign out and sign in with the school one."},
+    {"do": "If they are in the waiting room, message the teacher to let them in.", "check": "The teacher sees their name and admits them."},
+    {"do": "If they are in but can't hear, have them press Join Audio and pick computer audio.", "check": "They hear Zoom's test sound."},
+    {"do": "If there's still no sound, check that the volume is up and Zoom is using the right speaker.", "check": "They hear Zoom's test sound."},
+    {"do": "Restart the device, then join the class again from Canvas.", "check": "They are in the class and can hear it."}
+  ],
+  "handoff": ["Class name and meeting time", "Which account Zoom shows", "The exact message on the screen", "Whether other students got in"]
+}
