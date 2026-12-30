@@ -7,8 +7,8 @@ what they tried. It only suggests: the tech decides.
 It's a companion to [Tier Up](https://tier-up.natalie-farrell.com). Tier Up is for practicing a procedure ahead of time.
 Tier Check is for following one while you work on a ticket.
 
-**It isn't online yet.** Its address will be tier-check.natalie-farrell.com. The page works on your own computer, with
-six sample tickets and a box to type your own. The guide on the page is Yue, a dog.
+**Try it here: [tier-check-atsudogu4a-uw.a.run.app](https://tier-check-atsudogu4a-uw.a.run.app).** The page has six
+sample tickets and a box to type your own, and it works on your own computer too. The guide on the page is Yue, a dog.
 
 Everything here is made up: the school, the procedures and the tickets. The procedures are written for this demo, so
 don't use them as real instructions.
